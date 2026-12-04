@@ -1,0 +1,11 @@
+{
+  "versionCode": 12,
+  "versionName": "1.6",
+  "notes": [
+    "إصلاح انهيار التطبيق عند حذف الصور.",
+    "الرجوع من شاشة الصورة بيرجّع لنفس القائمة اللي كنت فيها."
+  ],
+  "url": "https://raw.githubusercontent.com/Wannoous/wlens-updates/main/wlens/W-Lens.apk",
+  "sha256": "bd6a03bcddcdfb3e3ab99e6f5be8a99a12993b630d11b0d1d179890b83d9e6b7",
+  "size": 52851651
+}
