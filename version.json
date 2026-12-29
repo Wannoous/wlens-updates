@@ -1,11 +1,13 @@
 {
-  "versionCode": 16,
-  "versionName": "1.10",
+  "versionCode": 17,
+  "versionName": "1.11",
   "notes": [
-    "نطاق البحث بقى يعرض الفولدرات اللي على الموبايل بس: اللي حذفتها مش هتظهر تاني في الشرائح ولا في العدد",
-    "الفولدرات اللي لسه موجودة بس فاضية دلوقتي بتفضل محفوظة في اختيارك"
+    "محرك قراءة واحد: Paddle (اتشال Tesseract خالص، والتطبيق أخف)",
+    "النسخ الاحتياطي: الملف الجديد بيتكتب ويتأكد قبل ما القديم يتمسح",
+    "التحديث: الحجم والبصمة إلزاميين، والبصمة بتتعاد على الملف قبل التثبيت",
+    "إصلاحات صلاحيات و16KB ودعم أندرويد 15"
   ],
-  "url": "https://raw.githubusercontent.com/Wannoous/wlens-updates/main/wlens/W-Lens.apk",
-  "sha256": "b0eb096d0596de2890847f0e58fc850b02c1d81a6c7a31f74982ec149f462271",
-  "size": 52851167
+  "url": "https://github.com/Wannoous/wlens-updates/releases/download/v1.11/W-Lens.1.11-arm64.apk",
+  "sha256": "5bd1c39396f130b4d183864b1ef6113b6f7e3e5103b8d395137976bc388b6a74",
+  "size": 77867439
 }
